@@ -8,5 +8,5 @@ Below list my topic about junior java programming topics here.
 + Math and System classes use static methods to be util, but not for Runtime class.
 + @SuppressWarning usage.
 
-![java.lang](https://github.com/lishan/blog/blob/master/Pictures/1.png)
+
 
