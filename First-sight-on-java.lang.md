@@ -1,5 +1,7 @@
 > After feel boring typing in sinaapp engine, mainly caused by they asking money for me.^_^.
 > So shall we start in git hub wiki now? OK, enjoy it.
+
+What's the first one? How about java.lang?
 ---
 Below list my topic about junior java programming topics here.
 + Immutable classes and cache strategy
