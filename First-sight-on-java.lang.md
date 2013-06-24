@@ -3,7 +3,7 @@
 
 What's the first one? How about java.lang?
 ---
-Below list my topic about junior java programming topics here.
+Below list my topics about junior java programming here.
 + Immutable classes and cache strategy
 + Math and System classes use static methods to be util, but not for Runtime class.
 + @SuppressWarning usage.
