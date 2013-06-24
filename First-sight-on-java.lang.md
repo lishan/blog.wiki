@@ -20,6 +20,7 @@ String s = "abc".intern();
 String s1 = new String("abc").intern();
 assertTrue(s1 == s2);
 ```
+In addition, the *StringBuilder* and *StringBuffer* can help you do concatenate string. You should be already know its difference.^_^.
 
 
 
