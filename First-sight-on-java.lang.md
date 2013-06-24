@@ -21,7 +21,18 @@ String s1 = new String("abc").intern();
 assertTrue(s1 == s2);
 ```
 In addition, the *StringBuilder* and *StringBuffer* can help you do concatenate string. You should be already know its difference.^_^.
-
-
+However,some sub-classes related *Number*.Cloud you know how could these objects generate?
+```java
+Integer i1 = 12;
+Integer i2 = 12;
+assertTrue(i1 == i2);
+```
+```java
+Integer i1 = 1234;
+Integer i2 = 1234;
+assertFalse(i1 == i2);
+```
+There you can see if *Integer* is small enough to use constant copy in memory not for object in heap.
+For Others, *Boolean* , yes , that's correct. It's used as constant. But not for *Double*, *Byte*.  
 
 
