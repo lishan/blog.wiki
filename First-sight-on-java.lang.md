@@ -49,5 +49,12 @@ Object test{
  
 @SuppressWarnings usage
 ---
-annotation helps java more do the 
+annotation helps java more do the config inline, like javadoc comments help java to contain document.
 
+> value deprecation : use @deprecated method
+> value unchecked : cast class
+> value fallthrough : Switch contains no break
+> value path : no path warning
+> value serial : @see serialible
+> value finally : finally clause
+> value all : all of these
