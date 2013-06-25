@@ -33,6 +33,21 @@ Integer i2 = 1234;
 assertFalse(i1 == i2);
 ```
 There you can see if *Integer* is small enough to use constant copy in memory not for object in heap.
-For Others, *Boolean* , yes , that's correct. It's used as constant. But not for *Double*, *Byte*.  
+For Others, *Boolean* , yes , that's correct. It's used as constant. But not for *Double*, *Byte*. 
 
+Some classes are lived for containing static methods
+---
+You can look at into this mode together with static import feature. This can help us implement utils. Like the *JUnit Assert* class and *Mokitco main* util class do this way. Paste *Scala* code to show how it implement in other JVM-based language.
+
+```scala
+Object test{
+   def main(args : Array[String]):Unit{
+       printf("hello world");
+   }
+}
+```
+ 
+@SuppressWarnings usage
+---
+annotation helps java more do the 
 
