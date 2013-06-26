@@ -29,6 +29,9 @@ generated components.For example.
 </ui:repeat>
 ```
 You can see the generating id like test:0:test1,test:1:test1. But for c:foreach, it cannot give this iterator so you must code all by yourself. In conclusion, it's highly recommended using UI:Repeat. 
+>There has comments here. Nowadays, I find c taglib is runing before f:event preRenderView and maybe it has some problems compared with ui:repeat. However, there has a real case for c:foreach pointing out.
+> When composite in ui:repeat, if composite has an generated id in iterator and status index, there will cause errors. But not for c:foreach.
+
 +c taglib
 If you often do with c:if and c:choose tags, you maybe find it not work especially in composite and complex scene. So the component rendered attribute can give you a hand. You can think you logic can be accomplish by using rendered.
 +composite
