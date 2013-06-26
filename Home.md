@@ -1,8 +1,8 @@
 About me
 ---
-From Apr 1st 2013, I stepped into work as a software developer mainly focus on javaEE developing. This blog aim s to share experience and record my work in case I forget it. I think it can contains not only technology but emotion. 
+From Apr 1st 2013, I stepped into work as a software developer mainly focus on javaEE developing. This blog aims to share experience and record my work in case I forget it. I think it can contains not only technology but emotion. 
 
-[Connect me lishan.yu@oracle.com](mailto:lishan.yu@oracle.com)
+[Connect me email](mailto:lishan.yu@oracle.com)
 
 Topics list here
 ---
