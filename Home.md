@@ -1,6 +1,5 @@
 Welcome to the my blog!
 ---
-> **Happy coding,Happy life**
 
 Topics list here
 ---
