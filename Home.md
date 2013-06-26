@@ -1,6 +1,3 @@
-Welcome to the my blog!
----
-
 Topics list here
 ---
 + Java
