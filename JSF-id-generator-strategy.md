@@ -4,7 +4,7 @@ jsf ids are used in components taglibs like h and composite.Refer to this page [
 
 When we need jsf id?
 ---
-Have you ever met this problem that the page said you must give an id to specific component especially our own develop component like nib:ajaxCommandLink?
+Have you ever met this problem that the page said you must give an id to specific component especially our own develop component like ajaxCommandLink?
 You use render attribute in an ajax component to re-render a section but unfortunately the id not found.So you must know more about how the jsf generate ids.
 The Core interface you need care about
 NamingContainer interface In jsf generating ids,using the colon to separate parent and child id. You can see all like test:test1:test2 id in our page.
@@ -39,7 +39,7 @@ In designing composite, we often set id is an attribute and required. However, I
 
 Render
 ---
-Work with <nib:ajaxCommandLink> or <f:ajax>, the render to flag you want to rendered section. It has two ways to write the id.
+Work with <ajaxCommandLink> or <f:ajax>, the render to flag you want to rendered section. It has two ways to write the id.
 +From root
 like :test:test1, the first colon is to demonstrate it search from root;
 +Relative
