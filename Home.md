@@ -13,7 +13,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 + 2. **Middleware**
 + 3. **Database**
 + 4. **Operation System**
-+ 5. Visutalize
++ 5. Virtualize
 + 6. Hardware
 
 Topics list here
