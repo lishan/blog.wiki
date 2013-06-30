@@ -20,16 +20,20 @@ Middleware
 ---
 ## Server side(Language javaEE, Editor Intellj idea, Env JVM)
 Java
-[First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)\n
-[JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)\n
+[First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
+
+[JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
+
 Weblogic
 ## Client side(Language javascript & jquery, Editor Intellj idea(TODO), Env firefox & firebug)
-javascript\n
+javascript
+
 Brower
 
 Database(Language sql, Editor Sqldeveloper, Env n/a)
 ---
 Oracle && Mysql
+
 Nosql
 
 Operation System(Language shell, Editor vim, Env n/a)
