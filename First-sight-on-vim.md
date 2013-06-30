@@ -13,3 +13,6 @@ Step into [www.vim.org](http://www.vim.org), search the plugin, you can thousand
 + Which language is vim used for coding? You can some popular lang like python, ruby on rails, c, java, javascript and vim initial purpose shell. As we all know, vim is a light-weight editor so that cannot contrast with powerful c/c++ and java ide. You can know what vim locate.
 + Utility in vim is important to provide vim like other ide, so choose the functions you like.
 + Color scheme I like the most popular one, you can see it download twice than runner-up.  
+
+Install Vim and enrich it
+---
