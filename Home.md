@@ -41,3 +41,5 @@ maven
 git & svn
 
 markdown editor
+
+python
