@@ -16,3 +16,19 @@ Step into [www.vim.org](http://www.vim.org), search the plugin, you can thousand
 
 Install Vim and enrich it
 ---
+> I have tested plugins taglist(file structure), nerd(file system structure) and use javascript and jquery.
+
+```
+filetype on
+let Tlist_Auto_Highlight_Tag = 1
+let Tlist_Auto_Open = 1
+let Tlist_Auto_Update = 1
+let Tlist_Close_On_Select = 0
+let Tlist_Compact_Format = 0
+let Tlist_Exit_OnlyWindow = 1
+let NERDChristmasTree = 1
+let NERDTreeWinPos = "right"
+autocmd VimEnter * NERDTree
+au BufRead,BufNewFile jquery.*.js set ft=javascript syntax=jquery
+let g:molokai_original = 1
+```
