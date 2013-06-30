@@ -26,6 +26,8 @@ Middleware
 
 ## Client side(Language javascript & jquery, Editor Intellj idea(TODO), Env firefox & firebug)
 
+> [http://learn.jquery.com/](http://learn.jquery.com/)
+
 Database(Language sql, Editor Sqldeveloper, Env n/a)
 ---
 
