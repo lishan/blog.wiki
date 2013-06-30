@@ -18,14 +18,14 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 
 Middleware
 ---
-+ Server side
-+ + Java
+# Server side
+## Java
 
 [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
-+ + JSF
+## JSF
 
 [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
-+ + EJB
-+ Client side
-+ + Javascript
-+ + Jquery
+## EJB
+# Client side
+## Javascript
+## Jquery
