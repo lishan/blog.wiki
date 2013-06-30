@@ -39,7 +39,6 @@ Nosql
 
 Operation System(Language shell, Editor vim, Env n/a)
 ---
-linux
 
 > [First sight on Vim](https://github.com/lishan/blog/wiki/First-sight-on-vim)
 
