@@ -37,10 +37,18 @@ Operation System(Language shell, Editor vim, Env n/a)
 ---
 
 > [First sight on Vim](https://github.com/lishan/blog/wiki/First-sight-on-vim)
+>
+> Shell scripts
+>
+> Perl you should know
 
 Others
 ---
 maven
+
+> Advanced maven feature
+>
+> Write maven plugin
 
 git & svn
 
