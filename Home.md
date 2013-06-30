@@ -8,12 +8,13 @@ About Software Engineering
 ---
 
 Oracle has pointed out the idea that software and hardware mix provided service, so architecture would be like below. Since I didn't like position me as business staff, care about the bold section, familiar with it.
-1. Application
-2. **Middleware**
-3. **Database**
-4. **Operation System**
-5. Visutalize
-6. Hardware
+
++1. Application
++2. **Middleware**
++3. **Database**
++4. **Operation System**
++5. Visutalize
++6. Hardware
 
 Topics list here
 ---
