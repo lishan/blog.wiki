@@ -42,4 +42,6 @@ git & svn
 
 markdown editor
 
+scala
+
 python
