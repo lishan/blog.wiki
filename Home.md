@@ -4,6 +4,17 @@ From Apr 1st 2013, I stepped into work as a software developer mainly focus on j
 
 [Connect me email](mailto:lishan.yu@oracle.com)
 
+About Software Engineering
+---
+
+Oracle has pointed out the idea that software and hardware mix provided service, so architecture would be like below. Since I didn't like position me as business staff, care about the bold section, familiar with it.
+1. Application
+2. **Middleware**
+3. **Database**
+4. **Operation System**
+5. Visutalize
+6. Hardware
+
 Topics list here
 ---
 + Java
@@ -12,4 +23,3 @@ Topics list here
 + JavaEE
 
 [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
-+ Mysql 
