@@ -16,11 +16,16 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 + 5. Virtualize
 + 6. Hardware
 
-Topics list here
+Middleware
 ---
-+ Java
++ Server side
++ + Java
 
 [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
-+ JavaEE
++ + JSF
 
 [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
++ + EJB
++ Client side
++ + Javascript
++ + Jquery
