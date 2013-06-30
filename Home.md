@@ -40,6 +40,8 @@ maven
 
 git & svn
 
+[http://gitref.org/index.html](http://gitref.org/index.html)
+
 markdown editor
 
 scala
