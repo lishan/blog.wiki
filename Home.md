@@ -33,7 +33,7 @@ Brower
 
 Database(Language sql, Editor Sqldeveloper, Env n/a)
 ---
-Oracle && Mysql
+Oracle & Mysql
 
 Nosql
 
