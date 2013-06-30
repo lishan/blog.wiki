@@ -18,14 +18,20 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 
 Middleware
 ---
-# Server side
-## Java
-
+## Server side(Language javaEE, Editor Intellj idea, Env JVM)
+### Java
 [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
-## JSF
-
 [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
-## EJB
-# Client side
-## Javascript
-## Jquery
+### Weblogic
+## Client side(Language javascript & jquery, Editor Intellj idea(TODO), Env firefox & firebug)
+### javascript
+### Brower
+
+Database(Language sql, Editor Sqldeveloper, Env n/a)
+---
+## Oracle && Mysql
+## Nosql
+
+Operation System(Language shell, Editor vim, Env n/a)
+---
+## linux
