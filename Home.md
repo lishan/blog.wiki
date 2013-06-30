@@ -21,8 +21,11 @@ Middleware
 ## Server side(Language javaEE, Editor Intellj idea, Env JVM)
 Java
 > [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
+>
 > [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
+
 Weblogic
+
 ## Client side(Language javascript & jquery, Editor Intellj idea(TODO), Env firefox & firebug)
 javascript
 
