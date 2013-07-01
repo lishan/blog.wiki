@@ -65,3 +65,17 @@ markdown editor
 scala
 
 python
+
+Project
+---
+**1.[https://github.com/lishan/Contactmen](https://github.com/lishan/Contactmen)**
+
+```
+lang : scala
+framework : play
+database : mysql
+editor : intellJ idea
+env : ubuntu
+```
+
+> Test to implement web application stack record contact info.
