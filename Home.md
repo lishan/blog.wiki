@@ -68,7 +68,7 @@ python
 
 Project
 ---
-**1.[https://github.com/lishan/Contactmen](https://github.com/lishan/Contactmen)**
+**1.  [https://github.com/lishan/Contactmen](https://github.com/lishan/Contactmen)**
 
 ```
 lang : scala
