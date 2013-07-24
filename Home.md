@@ -30,7 +30,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 
 +    Client side 
 
-> Description : language javascript & jquery, editor Intellj idea(TODO), env firefox & firebug 
+> Description : language javascript and jquery, editor Intellj idea, env firebug 
 
 ``` 
 + [http://learn.jquery.com/](http://learn.jquery.com/)
