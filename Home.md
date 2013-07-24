@@ -18,7 +18,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 
 # Middleware
 
-+    Server side 
+1.    Server side 
 
     > Description : language java and j2ee, editor Intellj idea, env JVM
 
@@ -26,46 +26,38 @@ Oracle has pointed out the idea that software and hardware mix provided service,
     + [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
     + Touch Mockito [https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
 
-+    Client side 
+2.    Client side 
 
-> Description : language javascript and jquery, editor Intellj idea, env firebug 
+    > Description : language javascript and jquery, editor Intellj idea, env firebug 
 
-```
-+ [http://learn.jquery.com/](http://learn.jquery.com/)
-```
+    + [http://learn.jquery.com/](http://learn.jquery.com/)
 
-+    Database 
+3.    Database 
 
-> Description : language sql, editor Sqldeveloper, env n/a 
+    > Description : language sql, editor Sqldeveloper, env n/a 
 
-```
-+ Oracle
-+ Mysql
-+ hsqldb(file system db based on java)
-```
+    + Oracle
+    + Mysql
+    + hsqldb(file system db based on java)
 
-+    Operation System
+4.    Operation System
 
-> Description : language shell, editor vim, env n/a 
+    > Description : language shell, editor vim, env n/a 
 
-```
-+ [First sight on Vim](https://github.com/lishan/blog/wiki/First-sight-on-vim)
-+ Shell scripts
-+ Perl you should know
-```
+    + [First sight on Vim](https://github.com/lishan/blog/wiki/First-sight-on-vim)
+    + Shell scripts
+    + Perl you should know
  
-+    Others 
+5.    Others
 
-```
-+ Advanced maven feature
-+ Write maven plugin
-+ [http://gitref.org/index.html](http://gitref.org/index.html)
-+ markdown editor
-+ scala
-+ python
-```
+    + Advanced maven feature
+    + Write maven plugin
+    + [http://gitref.org/index.html](http://gitref.org/index.html)
+    + markdown editor
+    + scala
+    + python
 
-Project 
+Project
 ---
  
 **1.  [https://github.com/lishan/Contactmen](https://github.com/lishan/Contactmen)** 
