@@ -16,8 +16,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 + 5. Virtualize
 + 6. Hardware
 
-Middleware
----
+# Middleware
 1. Server side
 > Description : language java and j2ee, editor Intellj idea, env JVM
 
@@ -60,6 +59,7 @@ Middleware
 + markdown editor
 + scala
 + python
+```
 
 Project
 ---
