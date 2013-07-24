@@ -18,13 +18,13 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 
 Middleware
 ---
-## Server side(Language javaEE, Editor Intellj idea, Env JVM)
-
-> [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
->
-> [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
->
-> Touch Mockito [https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
+## Server side
+> Description : language java and j2ee, editor Intellj idea, env JVM
+```
+ [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
+ [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
+ Touch Mockito [https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
+```
 
 ## Client side(Language javascript & jquery, Editor Intellj idea(TODO), Env firefox & firebug)
 
