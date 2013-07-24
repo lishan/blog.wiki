@@ -20,7 +20,8 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 
 +    Server side 
 
-> Description : language java and j2ee, editor Intellj idea, env JVM 
+> Description : language java and j2ee, editor Intellj idea, env JVM
+> 
 
 ```
 + [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
@@ -31,6 +32,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 +    Client side 
 
 > Description : language javascript and jquery, editor Intellj idea, env firebug 
+>
 
 ``` 
 + [http://learn.jquery.com/](http://learn.jquery.com/)
@@ -39,6 +41,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 +    Database 
 
 > Description : language sql, editor Sqldeveloper, env n/a 
+>
 
 ``` 
 + Oracle
@@ -49,6 +52,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 +    Operation System 
 
 > Description : language shell, editor vim, env n/a 
+>
 
 ``` 
 + [First sight on Vim](https://github.com/lishan/blog/wiki/First-sight-on-vim)
@@ -68,8 +72,10 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 ``` 
 
 Project 
---- 
+---
+ 
 **1.  [https://github.com/lishan/Contactmen](https://github.com/lishan/Contactmen)** 
+
 ``` 
 lang : scala
 framework : play
@@ -77,5 +83,3 @@ database : mysql
 editor : intellJ idea
 env : ubuntu
 ```
- 
-> Test to implement web application stack record contact info.
