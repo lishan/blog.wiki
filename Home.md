@@ -16,16 +16,15 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 + 5. Virtualize
 + 6. Hardware 
 
-# Middleware
-
 +    Server side 
 
     > Description : language java and j2ee, editor Intellj idea, env JVM
 
     + [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
     + [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
-    + Touch Mockito [https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
-
+    + Touch Mockito
+         +[https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
+   
 +    Client side 
 
     > Description : language javascript and jquery, editor Intellj idea, env firebug 
