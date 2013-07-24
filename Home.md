@@ -14,7 +14,10 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 + **3.Database**
 + **4.Operation System**
 + 5.Virtualize
-+ 6.Hardware 
++ 6.Hardware
+
+Details
+---
 
 +    Server side 
 
