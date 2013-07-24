@@ -18,7 +18,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 
 # Middleware
 
-1.    Server side 
++    Server side 
 
 > Description : language java and j2ee, editor Intellj idea, env JVM 
 
@@ -28,7 +28,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 + Touch Mockito [https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
 ```
 
-2.    Client side 
++    Client side 
 
 > Description : language javascript & jquery, editor Intellj idea(TODO), env firefox & firebug 
 
@@ -36,7 +36,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 + [http://learn.jquery.com/](http://learn.jquery.com/)
 ``` 
 
-3.     Database 
++    Database 
 
 > Description : language sql, editor Sqldeveloper, env n/a 
 
@@ -46,7 +46,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 + hsqldb(file system db based on java)
 ``` 
 
-4.    Operation System 
++    Operation System 
 
 > Description : language shell, editor vim, env n/a 
 
@@ -56,7 +56,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 + Perl you should know
 ```
  
-5.    Others 
++    Others 
 
 ``` 
 + Advanced maven feature
