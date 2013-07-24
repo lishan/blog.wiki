@@ -19,7 +19,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 Details
 ---
 
-1.    Server side 
++    Server side 
 
     > Description : language java and j2ee, editor Intellj idea, env JVM
 
@@ -28,7 +28,7 @@ Details
     + Touch Mockito
          + [https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
    
-2.    Client side 
++    Client side 
 
     > Description : language javascript and jquery, editor Intellj idea, env firebug 
 
