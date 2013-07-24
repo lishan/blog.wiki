@@ -21,7 +21,6 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 +    Server side 
 
 > Description : language java and j2ee, editor Intellj idea, env JVM
-> 
 
 ```
 + [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
@@ -32,29 +31,26 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 +    Client side 
 
 > Description : language javascript and jquery, editor Intellj idea, env firebug 
->
 
-``` 
+```
 + [http://learn.jquery.com/](http://learn.jquery.com/)
 ``` 
 
 +    Database 
 
 > Description : language sql, editor Sqldeveloper, env n/a 
->
 
 ```
 + Oracle
 + Mysql
 + hsqldb(file system db based on java)
-``` 
+```
 
 +    Operation System 
 
 > Description : language shell, editor vim, env n/a 
->
 
-``` 
+```
 + [First sight on Vim](https://github.com/lishan/blog/wiki/First-sight-on-vim)
 + Shell scripts
 + Perl you should know
@@ -62,14 +58,14 @@ Oracle has pointed out the idea that software and hardware mix provided service,
  
 +    Others 
 
-``` 
+```
 + Advanced maven feature
 + Write maven plugin
 + [http://gitref.org/index.html](http://gitref.org/index.html)
 + markdown editor
 + scala
 + python
-``` 
+```
 
 Project 
 ---
