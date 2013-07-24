@@ -43,7 +43,7 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 > Description : language sql, editor Sqldeveloper, env n/a 
 >
 
-``` 
+```
 + Oracle
 + Mysql
 + hsqldb(file system db based on java)
