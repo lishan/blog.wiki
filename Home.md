@@ -18,53 +18,44 @@ Oracle has pointed out the idea that software and hardware mix provided service,
 
 Middleware
 ---
-## Server side
+1. Server side
 > Description : language java and j2ee, editor Intellj idea, env JVM
 ```
- [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
- [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
- Touch Mockito [https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
++ [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
++ [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
++ Touch Mockito [https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
 ```
 
-## Client side(Language javascript & jquery, Editor Intellj idea(TODO), Env firefox & firebug)
+2. Client side
+> Description : language javascript & jquery, editor Intellj idea(TODO), env firefox & firebug
+```
++ [http://learn.jquery.com/](http://learn.jquery.com/)
+```
 
-> [http://learn.jquery.com/](http://learn.jquery.com/)
+3. Database
+> Description : language sql, editor Sqldeveloper, env n/a
+```
++ Oracle
++ Mysql
++ hsqldb(file system db based on java)
+```
 
-Database(Language sql, Editor Sqldeveloper, Env n/a)
----
+4. Operation System
+> Description : language shell, editor vim, env n/a
+```
++ [First sight on Vim](https://github.com/lishan/blog/wiki/First-sight-on-vim)
++ Shell scripts
++ Perl you should know
+```
 
-> Oracle
->
-> Mysql
->
-> hsqldb(file system db based on java)
-
-Operation System(Language shell, Editor vim, Env n/a)
----
-
-> [First sight on Vim](https://github.com/lishan/blog/wiki/First-sight-on-vim)
->
-> Shell scripts
->
-> Perl you should know
-
-Others
----
-maven
-
-> Advanced maven feature
->
-> Write maven plugin
-
-git & svn
-
-> [http://gitref.org/index.html](http://gitref.org/index.html)
-
-markdown editor
-
-scala
-
-python
+5. Others
+```
++ Advanced maven feature
++ Write maven plugin
++ [http://gitref.org/index.html](http://gitref.org/index.html)
++ markdown editor
++ scala
++ python
 
 Project
 ---
