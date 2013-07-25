@@ -2,7 +2,7 @@ About me
 ---
 
 From Apr 1st 2013, I stepped into work as a software developer mainly focus on javaEE developing. This blog aims to share experience and record my work in case I forget it. I think it contains not only technology but emotion.  
-[Send me email](mailto:lishan.yu@oracle.com) 
+[Send me email](mailto:yulishan3@gmail.com) 
 
 About Software Engineering 
 --- 
