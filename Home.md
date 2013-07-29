@@ -58,6 +58,7 @@ Details
     + markdown editor
     + scala
     + python
+    + spring framework
 
 Project
 ---
