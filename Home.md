@@ -33,6 +33,7 @@ Details
       Description : language javascript and jquery, editor Intellj idea, env firebug 
 
     + [http://learn.jquery.com/](http://learn.jquery.com/)
+    + [Touch jquery](https://github.com/lishan/blog/wiki/Touch-jquery)
 
 +    Database 
 
