@@ -55,7 +55,8 @@ Details
 
     + Advanced maven feature
     + Write maven plugin
-    + [http://gitref.org/index.html](http://gitref.org/index.html)
+    + git
+        + [http://gitref.org/index.html](http://gitref.org/index.html)
     + markdown editor
     + scala
     + python
