@@ -1,3 +1,5 @@
+
+
 What's jsf component id?
 ---
 jsf ids are used in components taglibs like h and composite.Refer to this page [JSF docs](http://docs.oracle.com/cd/E17802_01/j2ee/javaee/javaserverfaces/2.0/docs/pdldocs/facelets/index.html) to see all tags here.
