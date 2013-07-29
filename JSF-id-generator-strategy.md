@@ -1,4 +1,5 @@
-
+> You should know more how to generate jsf ids.
+>
 
 What's jsf component id?
 ---
@@ -55,16 +56,3 @@ like test, you must care about this, all the components out of this container wi
 <h:form id="test2"/>
 ```
 
-Appendix
----
-```xhtml
-<composite id="composite">
-            <nib:div id="div1"/><!-- id is composite:div1 -->
-            <nib:div id="div2">
-                      <h:inputText id="text1"/><!-- id is composite:text1, has no div2 -->
-            </nib:div>
-            <ui:repeat>
-                       <h:outputText id="text2"><!-- id is composite:"jsf_generate_for_ui_repeat":0:text2, so cannot be chosen one line –>
-            </ui:repeat>
-</composite>
-```
