@@ -80,7 +80,7 @@
                 var property = meta[3].split(",");
                 if(property.length > 1){
                     var attrProperty = "attr-" + property[0];
-                    return $(elem).attr(acsProperty) == property[1];
+                    return $(elem).attr(attrProperty) == property[1];
                 }else{
                     var attrProperty = "attr-" + meta[3];
                     return typeof $(elem).attr(attrProperty) != "undefined";
