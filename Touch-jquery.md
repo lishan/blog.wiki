@@ -49,3 +49,45 @@
 })(jQuery);
 ```
 +    $.expr to extend jquery selector.
+```javascript
+/**
+ * Expand Jquery selector to support :attrAttribute(key,value) to do filter from Fred
+ * For example
+ * <div attr-test="true" >
+ *      this is first
+ * </div>
+ * <div attr-test="true">
+ *      this is second;
+ * </div>
+ * <div attr-test="false">
+ *      this is third
+ * </div>
+ * <script type=text/javascript>
+ *    $(function(){
+ *        //choose the third one
+ *        console.log($("div:attrAttribute(test,false)"));
+ *        //choose the first and second
+ *        console.log($("div:attrAttribute(test,true)"));
+ *        //choose all three
+ *        console.log($("div:attrAttribute(test)"));
+ *    });
+ * </script>
+ */
+(function($){
+    $.extend($.expr[':'],{
+        attrAttribute : function(elem,index,meta){
+            if(meta.length == 4 && typeof meta[3] != "undefined"){
+                var property = meta[3].split(",");
+                if(property.length > 1){
+                    var attrProperty = "attr-" + property[0];
+                    return $(elem).attr(acsProperty) == property[1];
+                }else{
+                    var attrProperty = "attr-" + meta[3];
+                    return typeof $(elem).attr(attrProperty) != "undefined";
+                }
+            }
+            return false;
+        }
+    })
+})(jQuery);
+```
