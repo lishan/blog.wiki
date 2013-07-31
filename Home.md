@@ -67,6 +67,10 @@ Project
  
 **1.  [https://github.com/lishan/Contactmen](https://github.com/lishan/Contactmen)** 
 
+> Complete connect local mysql database
+> Complete import bootstrap support
+> Defer reason by **NOT FAMILIAR WITH SCALA LANGUAGE**
+
 ```
 lang : scala
 framework : play
