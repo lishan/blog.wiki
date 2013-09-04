@@ -79,4 +79,3 @@ editor : intellJ idea
 env : ubuntu
 ```
 
-**2. Android ROM Project**
