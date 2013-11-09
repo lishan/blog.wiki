@@ -82,6 +82,7 @@ env : ubuntu
 **2. [https://github.com/lishan/markdown](https://github.com/lishan/markdown)**
 
 >    +     This is javaee project contains test cases for JSF, JPA, Struts2 and tiles, ejb.
+>    +     It has been completed, you should step to more details instructions.
 
 ```
 lang : java
