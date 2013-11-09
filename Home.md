@@ -1,13 +1,13 @@
 About me
 ---
 
-From Apr 1st 2013, I stepped into work as a software developer mainly focus on javaEE developing. This blog aims to share experience and record my work in case I forget it. I think it contains not only technology but emotion.  
+From Apr 1st 2013, I stepped into working as a software developer mainly focus on javaEE. This blog aims to share experience and record my work in case I forget it.
 [Send me email](mailto:yulishan3@gmail.com) 
 
 About Software Engineering 
 --- 
 
-Oracle has pointed out the idea that software and hardware mix provided service, so architecture would be like below. Since I didn't like position me as business staff, care about the bold section, familiar with it.
+Oracle has pointed out the idea that software and hardware will get together provided service, architecture would be like below. I should choose my mainly focus on domains.
  
 + 1.Application
 + **2.Middleware**
