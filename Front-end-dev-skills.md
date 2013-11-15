@@ -1,4 +1,3 @@
-You should know
 ---
 +    firebug
 +    html5(element and mega)
