@@ -34,6 +34,7 @@ Details
 
     + [http://learn.jquery.com/](http://learn.jquery.com/)
     + [Touch jquery](https://github.com/lishan/blog/wiki/Touch-jquery)
+    + [Firebug you should know](https://github.com/lishan/blog/wiki/You-should-know-firebug)
 
 +    Database 
 
