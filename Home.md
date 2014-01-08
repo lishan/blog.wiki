@@ -43,7 +43,7 @@ Details
     + Oracle
     + Mysql
     + hsqldb(file system db based on java)
-    + sql[SQL](https://github.com/lishan/blog/wiki/SQL-Phase-I)
+    + [SQL](https://github.com/lishan/blog/wiki/SQL-Phase-I)
 
 +    Operation System
 
