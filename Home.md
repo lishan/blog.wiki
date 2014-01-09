@@ -64,6 +64,10 @@ Details
     + python
     + spring framework
 
++    Miscellaneous enterprise to support developing
+    + Apache community, provided various of tools and framework, so amazing I think including struts,maven, lucence, etc.
+    + Atlassian, JIRA and confluence.
+
 Project
 ---
  
