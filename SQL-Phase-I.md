@@ -12,3 +12,4 @@ LIMIT and OFFSET key words are for searching rows.
 +    INTO
 OUTFILE or Tables
 +    FOR UPDATE
++    INNER JOIN, LEFT JOIN, RIGHT JOIN AND FULL JOIN
