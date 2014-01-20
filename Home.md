@@ -24,6 +24,7 @@ Details
       Description : language java and j2ee, editor Intellj idea, env JVM
 
     + [First sight on java.lang](https://github.com/lishan/blog/wiki/First-sight-on-java.lang)
+    + [javase able$ interfaces](https://github.com/lishan/blog/wiki/Java-able$-interfaces)
     + [JSF id generator strategy](https://github.com/lishan/blog/wiki/JSF-id-generator-strategy)
     + Touch Mockito
          + [https://code.google.com/p/mockito/](https://code.google.com/p/mockito/)
@@ -100,4 +101,3 @@ lang : java
 framework : maven based
 database : mysql
 ```
-
