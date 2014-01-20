@@ -25,3 +25,13 @@
  25 Transferable
  26 TypeVariable
  27 TypeVariable
+
+#!/usr/bin/perl 
+open FILE,"javadoc.txt";
+while(defined($line=<FILE>)){
+    chomp($line);
+    $_ = $line;
+    if(/able\b/ && !/table\b/i){
+        print $_."\n";
+    }
+}
