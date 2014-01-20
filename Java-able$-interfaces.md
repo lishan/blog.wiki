@@ -30,7 +30,7 @@ Main able$ java classes which are got from j2se package
 
 Perl truncate program
 ---
-#!/usr/bin/perl 
+\#\!/usr/bin/perl 
 open FILE,"javadoc.txt";
 while(defined($line=<FILE>)){
     chomp($line);
