@@ -19,10 +19,10 @@ npm is node package management tool to list, add, purge your node expanded packa
 Samples
 ---
 [getd repository](https://github.com/lishan/getd.git)
-> javascript editor : Webstorm
-> UI framework : semantic
-> library : jquery
-> nodejs artifact : express,mysql
+> * javascript editor : Webstorm
+> * UI framework : semantic
+> * library : jquery
+> * nodejs artifact : express,mysql
 
 TODO:
 * Need do research on nodejs multi module design.
