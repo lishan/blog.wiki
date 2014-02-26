@@ -37,6 +37,7 @@ Details
     + [Touch jquery](https://github.com/lishan/blog/wiki/Touch-jquery)
     + [Firebug you should know](https://github.com/lishan/blog/wiki/You-should-know-firebug)
     + angular
+    + [Nodejs first](https://github.com/lishan/blog/wiki/Fresh-meat-nodejs)
 
 +    Database 
 
