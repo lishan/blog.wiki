@@ -25,9 +25,10 @@ Samples
 > nodejs artifact : express,mysql
 
 TODO:
-1. Need do research on nodejs multi module design.
-2. semantic learning.
-3. nodejs artifact learning.
+     + Need do research on nodejs multi module design.
+     + semantic learning.
+     + nodejs artifact learning.
+     + Angular learning.
 
 Write below code to create javascript web server to return some html to client.
 ```javascript
