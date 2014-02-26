@@ -6,5 +6,12 @@ Based on Google chrome V8 javascript engine, it not requires new language but ja
 
 Nodejs & modules
 ---
-Nodejs uses modules as plugin to expand functions, popular module like http, to listen http request and request as web client. For now, you must be familiar with this module called express. You can know it's not only a javascript library but also a application to add dependency to our project.
+Nodejs uses modules as plugin to expand functions, popular module like http, to listen http request and request as web client. For now, you must be familiar with this module called express. You can know it's not only a javascript library but also a application to add dependency to our project. Use the below command to install global express to your machine.
+```bash
+npm install -g express
+```
+Use this to enable express module to your javascript artifact.
+```bash
+npm install express
+```
 
