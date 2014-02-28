@@ -38,3 +38,7 @@ Install Bower firstly to use `npm install -g bower` , config for project is call
 Mongo
 ---
 Download Mongo db for usage, bin/ it's main command tools and put these to system path route.
+
+Warnings
+---
+`<script>` tag should have closed tag `</script>`, cannot use `/>` instead.
