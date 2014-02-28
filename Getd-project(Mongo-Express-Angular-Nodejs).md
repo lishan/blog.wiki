@@ -1,4 +1,5 @@
 > I'd like to build a project with popular javascript technical stack MEAN, record something to progress.
+
 Git
 ---
 Nodejs is based on git project, so please install git firstly, configuration files for .gitconfig like below, especially care about proxy config.
@@ -30,6 +31,6 @@ install Bower firstly to use `npm install -g bower` , config for project is call
 {
         "proxy" :       "<server>:<port>",
         "https-proxy"   :       "<server>:<port>",
-        **"strict-ssl": false**
+        "strict-ssl": false
 }
 ```
