@@ -26,7 +26,7 @@ https-proxy = <server>:<port>
 
 Bower
 ---
-install Bower firstly to use `npm install -g bower` , config for project is called bower.json file and config file is .bowerrc below
+Install Bower firstly to use `npm install -g bower` , config for project is called bower.json file and config file is .bowerrc below
 ```
 {
         "proxy" :       "<server>:<port>",
@@ -34,3 +34,7 @@ install Bower firstly to use `npm install -g bower` , config for project is call
         "strict-ssl": false
 }
 ```
+
+Mongo
+---
+Download Mongo db for usage, bin/ it's main command tools and put these to system path route.
