@@ -42,3 +42,16 @@ Download Mongo db for usage, bin/ it's main command tools and put these to syste
 Warnings
 ---
 `<script>` tag should have closed tag `</script>`, cannot use `/>` instead.
+
+Grunt
+---
+
+Grunt init Gruntfile.js below, search plugins for grunt to register tasks.
+```javascript
+module.exports = function (grunt) {
+    grunt.initConfig({
+        pkg: grunt.file.readJSON('package.json')
+    });
+    grunt.registerTask('build', []);
+}
+```
