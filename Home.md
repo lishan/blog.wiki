@@ -64,6 +64,7 @@ Details
     + git
         + [http://gitref.org/index.html](http://gitref.org/index.html)
     + markdown editor
+        + [http://wowubuntu.com/markdown/](http://wowubuntu.com/markdown/)
     + scala
     + python
     + spring framework
