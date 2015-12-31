@@ -1,13 +1,20 @@
-About me
+Brief
 ---
 
-From Apr 1st 2013, I stepped into working as a software developer mainly focus on javaEE. This blog aims to share experience and record my work in case I forget it.
+I have learnt a lot of knowledge in web develop domain and tasted a lot technologies like java/javascript.
+Java is my first engineering language. J2SE/JVM, Struts2+Hibernate, Spring framework, J2EE especially JPA and various of Apache foundation artifacts.
+
++ JSP is already deprecated during this decade, because it has no loose coupling for web development. PHP is the same. Struts2 has resolved problem that front end get/set data from pure java bean, provied html tags to display and communicate with main java virtual machine.
++ J2EE is much heavier framework instead. All the front component should be bond with backend view/session components, moreover JSF, EJB have been instead with lightweight implementation like Angular, RESTFUL service.
++ Java web should be based on application server, like weblogic/websphere/glassfish, these should be paid software and provide more features like enable ejb and others. Unlike these, tomcat is more lightweight one but cannot support all J2EE implementation.
++ Javascript is more popular recent days. Nodejs helps javascript to extend its domains to backend development and suggests a new thinking that it will be correct to write an non-blocked program. Es6 has published and makes javascript more like backend languages like Java/Scala.
++ Jquery has dominated HTML DOM a lot of years, you would be provided all the manual operation to control HTML DOM by yourself. However, like Angular.js and Ember.js, have provided default functions by itself and no need to implement events one by one. These changed our program way and make it easier than before.
++ ORM, hibernate is to implement ORM and more and more software framework support it, like Ember data.
+
 [Send me email](mailto:yulishan3@gmail.com) 
 
-About Software Engineering 
---- 
-
-Oracle has pointed out the idea that software and hardware will get together provided service, architecture would be like below. I should choose my mainly focus on domains.
+Software Engineering 
+---
  
 + 1.Application
 + **2.Middleware**
@@ -38,6 +45,8 @@ Details
     + [Firebug you should know](https://github.com/lishan/blog/wiki/You-should-know-firebug)
     + [How about angular](https://github.com/lishan/blog/wiki/How-about-angular%3F)
     + [Nodejs first](https://github.com/lishan/blog/wiki/Fresh-meat-nodejs)
+    + Ember.js
+    + Angular.js
 
 +    Database 
 
@@ -48,6 +57,7 @@ Details
     + hsqldb(file system db based on java)
     + [SQL](https://github.com/lishan/blog/wiki/SQL-Phase-I)
     + DButils
+    + Postgresql
 
 +    Operation System
 
@@ -55,7 +65,8 @@ Details
 
     + [First sight on Vim](https://github.com/lishan/blog/wiki/First-sight-on-vim)
     + Shell scripts
-    + Perl you should know
+    + Perl 
+    + Python
  
 +    Others
 
@@ -75,31 +86,3 @@ Details
     + Firefox, firefox and thunderbird.
     + Spring framework.
     + JBoss seam, hibernate, integration test framework.
-
-Project
----
- 
-**1.  [https://github.com/lishan/Contactmen](https://github.com/lishan/Contactmen)** 
-
->    +     Complete connect local mysql database
->    +     Complete import bootstrap support
->    +     Defer reason by **NOT FAMILIAR WITH SCALA LANGUAGE**
-
-```
-lang : scala
-framework : play
-database : mysql
-editor : intellJ idea
-env : ubuntu
-```
-
-**2. [https://github.com/lishan/markdown](https://github.com/lishan/markdown)**
-
->    +     This is javaee project contains test cases for JSF, JPA, Struts2 and tiles, ejb.
->    +     It has been completed, you should step to more details instructions.
-
-```
-lang : java
-framework : maven based
-database : mysql
-```
